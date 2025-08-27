@@ -1,0 +1,72 @@
+
+.form-auth {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1rem;
+	background: #f7f9fc;
+	padding: 1.5rem 1.2rem;
+	border-radius: 10px;
+	box-shadow: 0 2px 12px rgba(26,34,51,0.07);
+	min-width: 260px;
+}
+
+.form-auth h3 {
+	color: #1a2233;
+	margin-bottom: 0.5rem;
+	font-size: 1.2rem;
+}
+
+.form-auth label {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	color: #27345a;
+	font-size: 1rem;
+	width: 100%;
+}
+
+.form-auth input {
+	margin-top: 0.3rem;
+	padding: 0.5rem 0.7rem;
+	border: 1px solid #c7d0e6;
+	border-radius: 6px;
+	font-size: 1rem;
+	width: 100%;
+	background: #fff;
+	transition: border 0.18s;
+}
+.form-auth input:focus {
+	border: 1.5px solid #4f8cff;
+	outline: none;
+}
+
+.form-auth button {
+	margin-top: 0.7rem;
+	background: #4f8cff;
+	color: #fff;
+	border: none;
+	border-radius: 6px;
+	padding: 0.6rem 1.5rem;
+	font-size: 1rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: background 0.18s;
+}
+.form-auth button:hover {
+	background: #1976d2;
+}
+
+.auth-link {
+	margin-top: 0.5rem;
+}
+.auth-link a {
+	color: #4f8cff;
+	text-decoration: underline;
+	font-size: 0.98rem;
+	cursor: pointer;
+	transition: color 0.18s;
+}
+.auth-link a:hover {
+	color: #1976d2;
+}

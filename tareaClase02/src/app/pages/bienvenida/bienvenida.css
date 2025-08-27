@@ -1,0 +1,32 @@
+
+.bienvenida {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 220px;
+	text-align: center;
+}
+
+.bienvenida h2 {
+	color: #1a2233;
+	font-size: 2rem;
+	margin-bottom: 0.7rem;
+	font-weight: 700;
+}
+
+.bienvenida p {
+	color: #27345a;
+	font-size: 1.1rem;
+	margin: 0.3rem 0;
+}
+
+.bienvenida a {
+	color: #4f8cff;
+	text-decoration: underline;
+	font-weight: 500;
+	transition: color 0.18s;
+}
+.bienvenida a:hover {
+	color: #1976d2;
+}

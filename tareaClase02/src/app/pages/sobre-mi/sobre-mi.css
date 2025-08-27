@@ -1,0 +1,41 @@
+
+.perfil {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 220px;
+	text-align: center;
+}
+
+.avatar {
+	width: 96px;
+	height: 96px;
+	border-radius: 50%;
+	margin-bottom: 1rem;
+	box-shadow: 0 2px 8px rgba(26,34,51,0.10);
+}
+
+.perfil h2 {
+	color: #1a2233;
+	font-size: 1.5rem;
+	margin-bottom: 0.5rem;
+	font-weight: 700;
+}
+
+.descripcion {
+	color: #27345a;
+	font-size: 1.08rem;
+	margin-bottom: 1rem;
+}
+
+.datos {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	color: #27345a;
+	font-size: 1rem;
+}
+.datos li {
+	margin-bottom: 0.3rem;
+}
